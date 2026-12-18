@@ -16,11 +16,8 @@ coloane_fft = []
 
 for start in range(0, N - dim_grup + 1, pas):
     grup = semnal[start : start + dim_grup]
-    
     fft_grup = np.fft.fft(grup)
-    
-    fft_jumatate = fft_grup[:dim_grup // 2]
-    
+    fft_jumatate = fft_grup[:pas]
     coloane_fft.append(np.abs(fft_jumatate))
 
 matrice_spectrograma = np.column_stack(coloane_fft)

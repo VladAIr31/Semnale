@@ -39,8 +39,9 @@ axs[2].set_xlabel('Timp (secunde)')
 fig.suptitle('Fenomenul de aliere: 3 semnale diferite eșantionate la fel', fontsize=14)
 
 plt.tight_layout()
-plt.show()
+
 plt.savefig("3.pdf")
+plt.show()
 
 
 
